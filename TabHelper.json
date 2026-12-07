@@ -1,0 +1,31 @@
+{
+  "texts": [
+    "я",
+    "иду",
+    "такая",
+    "вся",
+    "Dolce",
+    "gabbana"
+  ],
+  "intervalMs": 500,
+  "mode": "suffix",
+  "suffixCommand": "/tab suffix set ",
+  "prefixCommand": "/tab prefix set ",
+  "loop": true,
+  "running": false,
+  "settingsKey": "key.keyboard.pause",
+  "toggleKey": "key.keyboard.page.up",
+  "chatKey": "none",
+  "antiSpam": true,
+  "hidePatterns": [
+    "установлен новый префикс",
+    "установлен новый суффикс",
+    "тебе установлен",
+    "вам установлен",
+    "new prefix has been set",
+    "new suffix has been set",
+    "неизвестная или неполная команда"
+  ],
+  "keepPatterns": [],
+  "skipTexts": []
+}
